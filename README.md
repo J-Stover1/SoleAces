@@ -9,6 +9,11 @@ Phase 1
 - Code
 
 
+-----------------------------
+inspection-code-Code_Phantoms
+-----------------------------
+- Core Functionality Document
+
 -------
 Design
 -------
@@ -56,5 +61,7 @@ Team Meetings
 GROUP INFO
 
 Note-deliverable-1.txt
+Note-deliverable-2.txt
+Note-deliverable-3.txt
 
 README.md
