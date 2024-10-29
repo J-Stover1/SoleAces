@@ -4,6 +4,12 @@ File Directory Structure
 (folders are in lines and files like .txt and .md do not have them)
 =================================================
 -------
+Phase 1
+-------
+- Code
+
+
+-------
 Design
 -------
 - Prototypes
